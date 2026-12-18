@@ -13,5 +13,3 @@ I build ML systems and the backends that carry them. Currently an M.Tech CSE stu
 **Tools:** Python, C++, Java, Go, SQL, PyTorch, Spring Boot, Django REST, Docker, Linux
 
 📫 [LinkedIn](https://www.linkedin.com/in/giridharan-p-25835b200/) · [Email](mailto:pgiridharan2002@gmail.com) · [Buy me a coffee](https://buymeacoffee.com/giridharan)
-
-To show the intro on your profile, put it in the README.md of a public repo named exactly P-GIRIDHARAN.
