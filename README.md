@@ -2,7 +2,7 @@
 
 I build ML systems and the backends that carry them. Currently an M.Tech CSE student at IIIT Hyderabad.
 
-🎮 **[Play my portfolio](giridharan-p.vercel.app)**: drive a courier robot around a 3D circuit board where every chip is a job or project.
+🎮 **[Play my portfolio](https://giridharan-p.vercel.app/)**: drive a courier robot around a 3D circuit board where every chip is a job or project.
 
 **Experience**
 - **Microsoft**, Applied Scientist Intern: evaluation datasets and risk-aware grading for AI-generated Excel formulas
